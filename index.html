@@ -126,6 +126,11 @@ td .dot{display:inline-block;width:10px;height:10px;border-radius:3px;background
 .gal img{display:block;width:100%;height:auto}
 .gal figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px;background:var(--bg);border-top:1px solid var(--line)}
 .btn.pri{background:var(--func);border-color:var(--func);color:#fff}
+.ev{border-bottom:1px solid var(--line)}
+.ev .two{margin-top:18px}
+.ev h3{color:var(--func);margin:0 0 6px}
+.ev p{max-width:68ch;margin:0 0 14px}
+.ev p.note{margin-top:4px}
 details.tbl{margin-top:26px;border:1px solid var(--line);border-radius:14px;background:var(--bg);overflow:hidden}
 details.tbl summary{cursor:pointer;padding:14px 18px;font-weight:700;min-height:44px;box-sizing:border-box}
 details.tbl summary::marker{color:var(--func)}
@@ -173,7 +178,24 @@ td .old{color:var(--mut);text-decoration:line-through;margin-right:6px}
 <p class="meta">Trabzon, Ortahisar · Sanayi, Esentepe ve Değirmendere mahalleleri · Fonksiyonel ve atıl yeşil alan, kişi başı alan, yeşil alana ve toplu taşımaya erişim, Aralık 2026 (sürüm 3: halı sahalar fonksiyonel alandan çıkarıldı; ulaşım erişimi, planlanan tramvay hattı ve önemli yerlere mesafe eklendi) · Sentinel-2 uydu verisi, OpenStreetMap, yükseklik modeli ve TÜİK ADNKS 2025 nüfusu ile</p>
 <div class="figs" id="figs"></div>
 </div></header>
-<nav class="scroll" aria-label="Bölümler"><a href="#harita-b">Harita</a><a href="#karsilastirma">Karşılaştırma</a><a href="#atil">Atıl alanlar</a><a href="#parklar">Fonksiyonel alanlar</a><a href="#kisi-basi">Kişi başı m²</a><a href="#erisim">Yeşile erişim</a><a href="#ulasim">Ulaşım</a><a href="#onemli">Önemli yerler</a><a href="#dogrulama">Doğrulama</a><a href="#paftalar">Paftalar ve indirme</a><a href="#yontem">Yöntem</a></nav>
+<nav class="scroll" aria-label="Bölümler"><a href="#degerlendirme">Değerlendirme</a><a href="#harita-b">Harita</a><a href="#karsilastirma">Karşılaştırma</a><a href="#atil">Atıl alanlar</a><a href="#parklar">Fonksiyonel alanlar</a><a href="#kisi-basi">Kişi başı m²</a><a href="#erisim">Yeşile erişim</a><a href="#ulasim">Ulaşım</a><a href="#onemli">Önemli yerler</a><a href="#dogrulama">Doğrulama</a><a href="#paftalar">Paftalar ve indirme</a><a href="#yontem">Yöntem</a></nav>
+
+<section class="band ev" id="degerlendirme"><div class="wrap">
+<h2>Değerlendirme</h2>
+<div class="two">
+<div>
+<h3>Yeşil alan analizi</h3>
+<p>Sanayi, Esentepe ve Değirmendere mahallelerinin yaklaşık 172&nbsp;ha'lık alanında 302.483&nbsp;m² yeşil alan belirlenmiştir; bu, çalışma alanının %17,6'sıdır. Ancak bu yeşilin yalnızca %4,8'i (14.608&nbsp;m²) park, çocuk oyun alanı ve spor alanı gibi fonksiyonel kullanıma sahiptir. Kalan %95,2'si (287.875&nbsp;m²) atıl durumdadır. Atıl alanın %63,5'ini eğimi %20'yi aşan yamaçlar oluşturur. Onları bina arası boşluklar (30.095&nbsp;m²), mezarlık (28.366&nbsp;m²) ve dere/sahil kenarları (19.570&nbsp;m²) izler.</p>
+<p>En fazla fonksiyonel yeşil alan Esentepe'dedir (9.342&nbsp;m²) ve burada kişi başına 4,82&nbsp;m² düşer. Değirmendere'de yeşilin %89,5'i yamaç olduğu için kişi başı fonksiyonel alan 1,41&nbsp;m²'de kalır. Yeşil oranı en düşük (%7,9) olan Sanayi'de bu değer 1,07&nbsp;m²'dir. Üç mahallenin ortalaması 2,40&nbsp;m²/kişidir. Bu değer, Mekânsal Planlar Yapım Yönetmeliği'ndeki 10&nbsp;m²/kişi standardının yalnızca %24'üne karşılık gelir; 6.079 kişilik nüfus için 46.182&nbsp;m² eksik vardır. Bina arası boşluklar, dere kenarları ve ağaçlık alanlardaki 500&nbsp;m²'den büyük parçalar (toplam 46.045&nbsp;m²) parka dönüştürülürse kişi başı değer 9,98&nbsp;m²'ye çıkabilir. En büyük potansiyel 32.684&nbsp;m² ile Sanayi'dedir.</p>
+</div>
+<div>
+<h3>Erişilebilirlik analizi</h3>
+<p>Dünya Sağlık Örgütü'nün önerdiği 300&nbsp;m ölçütüne göre nüfusun %85,6'sı bir fonksiyonel yeşil alana 300&nbsp;m mesafededir (Esentepe %70,1, Değirmendere %98,2, Sanayi %84,8). Ancak bu alanların çoğu küçüktür. 300&nbsp;m içinde 0,5&nbsp;ha'dan büyük bir parka ulaşabilen nüfus yalnızca Esentepe'de vardır (%50,4); Değirmendere ve Sanayi'de bu oran sıfırdır.</p>
+<p>Yol ağı üzerinden ölçülen yürüme mesafesine göre nüfusun %67,4'ü bir otobüs durağına 500&nbsp;m içindedir. Bu oran Sanayi'de %90,9 ile en yüksek, Değirmendere'de %47,7 ile en düşüktür. Dolmuş durağına 500&nbsp;m içinde erişim yalnızca Esentepe'de vardır (%33,5). Ortahisar merkezine (Atatürk Alanı) yürüme süresi Esentepe'den 11,9, Değirmendere'den 23,6, Sanayi'den 31,0&nbsp;dakikadır. Araçla ise üç mahalleden de merkeze 3,6–4,4&nbsp;dakikada ulaşılır. Planlanan tramvay hattı, varsayılan durak yerleriyle, Sanayi'de nüfusun %79,5'ini durağa 500&nbsp;m mesafeye getirmektedir. Bu oran Değirmendere'de %14,7, Esentepe'de %0,2'dir.</p>
+<p class="note">Tramvay durak yerleri resmî olarak açıklanmadığı için varsayılandır; kesin yerler belli olduğunda son iki cümledeki oranlar değişebilir.</p>
+</div>
+</div>
+</div></section>
 
 <section class="band" id="harita-b"><div class="wrap">
 <div class="tabs" role="tablist" aria-label="Harita görünümü" id="tabs"></div>
