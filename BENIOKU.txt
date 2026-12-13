@@ -1,0 +1,24 @@
+Trabzon Ortahisar: Sanayi, Esentepe ve Değirmendere yeşil alan ve erişilebilirlik analizi
+Bağımsız web sitesi (internet bağlantısı gerekmez)
+
+BİLGİSAYARDA AÇMA
+  index.html dosyasına çift tıklayın. Harita, sekmeler, nüfus hesaplayıcısı ve indirme
+  düğmeleri tarayıcıda çalışır. Klasördeki img, dl ve fonts klasörleri index.html ile
+  aynı yerde kalmalıdır.
+
+İNTERNETTE YAYINLAMA (herhangi bir statik site barındırma hizmeti)
+  Bu klasörün tamamını olduğu gibi yükleyin. Örnekler:
+  - Netlify Drop: app.netlify.com/drop adresine klasörü sürükleyip bırakın.
+  - Cloudflare Pages veya Vercel: yeni proje > dosya yükle.
+  - GitHub Pages: klasörün içeriğini herkese açık bir deponun köküne koyun,
+    Settings > Pages > Branch: main, klasör: / (root).
+  Sunucu tarafı kod, veritabanı veya derleme adımı yoktur.
+
+İÇERİK
+  index.html  sayfa (istatistikler ve harita verisi gömülü)
+  img/        paftaların önizlemeleri (JPG)
+  dl/         indirilebilir dosyalar: 8 pafta (PNG, A3, 200 dpi), GIS paketi (zip), Excel
+  fonts/      Figtree yazı tipi (SIL Open Font License)
+
+Veri kaynakları: OpenStreetMap katkıcıları / Overture Maps (ODbL), Copernicus Sentinel-2,
+Copernicus GLO-30 DEM, ESA WorldCover, TÜİK ADNKS 2025. Tramvay durak yerleri varsayımdır.
