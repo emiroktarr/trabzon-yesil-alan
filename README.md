@@ -6,6 +6,7 @@ Sanayi, Esentepe ve Değirmendere mahalleleri için etkileşimli analiz sitesi:
 - yeşil alana erişim (300 m)
 - otobüs, dolmuş ve planlanan tramvay duraklarına erişim, Ortahisar merkezine yürüme ve araç mesafesi
 - önemli yerlere kuş uçuşu mesafe
+- üç mahallenin karşılaştırma tablosu (görüntülenebilir ve JPEG olarak indirilebilir)
 
 Canlı site: https://emiroktarr.github.io/trabzon-yesil-alan/
 

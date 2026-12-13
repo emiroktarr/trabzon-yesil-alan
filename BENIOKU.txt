@@ -16,8 +16,9 @@ BİLGİSAYARDA AÇMA
 
 İÇERİK
   index.html  sayfa (istatistikler ve harita verisi gömülü)
-  img/        paftaların önizlemeleri (JPG)
-  dl/         indirilebilir dosyalar: 8 pafta (PNG, A3, 200 dpi), GIS paketi (zip), Excel
+  img/        paftaların ve karşılaştırma tablosunun önizlemeleri (JPG)
+  dl/         indirilebilir dosyalar: 8 pafta (PNG, A3, 200 dpi), üç mahallenin karşılaştırma
+              tablosu (JPEG), GIS paketi (zip), Excel
   fonts/      Figtree yazı tipi (SIL Open Font License)
 
 Veri kaynakları: OpenStreetMap katkıcıları / Overture Maps (ODbL), Copernicus Sentinel-2,
